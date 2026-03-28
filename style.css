@@ -1,0 +1,112 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, #210F00, #3E120A, #5a020f, #8a2e3c);
+    text-align: center;
+    margin: 0;
+    padding-top: 50px; /* dorong ke tengah atas */
+}
+
+/* container biar semua isi center */
+body > * {
+    max-width: 500px; /* biar pas di laptop */
+    margin: auto;
+}
+
+/* judul */
+h1 {
+    color: white;
+    font-size: 32px; /* diperbesar */
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: white;
+}
+
+/* menu */
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+/* card */
+.card {
+    width: 260px; /* diperbesar */
+    padding: 22px;
+    font-size: 18px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* hover */
+.card:hover {
+    transform: translateY(-5px) scale(1.05); /* naik dikit + zoom */
+    background: #ffeaea;
+}
+
+/* halaman */
+.box {
+    margin-top: 20px;
+    padding: 25px;
+    width: 100%;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(6px);
+    animation: fadeIn 0.4s ease;
+}
+
+/* hidden */
+.hidden {
+    display: none;
+}
+
+/* input */
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* tombol */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    transition: 0.3s;
+}
+
+/* hover tombol */
+button:hover {
+    background: #ffb3b3;
+}
+
+/* hasil */
+p {
+    color: white;
+    font-weight: bold;
+}
+
+/* animasi halus */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

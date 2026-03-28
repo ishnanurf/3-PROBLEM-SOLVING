@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- supaya karakter aman -->
+    <title>problem solving js</title> <!-- judul tab -->
+    <link rel="stylesheet" href="style.css"> <!-- hubungkan css -->
+</head>
+<body>
+
+<h1>PROBLEM SOLVING</h1> <!-- judul utama -->
+
+<!-- ===== MENU ===== -->
+<div class="menu"> <!-- container menu -->
+    <div class="card" onclick="show('prima')">Bilangan Prima</div> <!-- card ke prima -->
+    <div class="card" onclick="show('palindrom')">Palindrom</div> <!-- card ke palindrom -->
+    <div class="card" onclick="show('faktorial')">Faktorial</div> <!-- card ke faktorial -->
+</div>
+
+<!-- ===== PRIMA ===== -->
+<div id="prima" class="box hidden"> <!-- halaman prima -->
+    <h2>Cek Bilangan Prima</h2> <!-- judul -->
+
+    <input type="number" id="primaInput" placeholder="Masukkan Angka"> <!-- input angka -->
+    <button onclick="cekPrima()">Cek</button> <!-- tombol cek -->
+
+    <p id="hasilPrima"></p> <!-- hasil -->
+
+    <button onclick="back()">Kembali</button> <!-- tombol kembali -->
+</div>
+
+<!-- ===== PALINDROM ===== -->
+<div id="palindrom" class="box hidden"> <!-- halaman palindrom -->
+    <h2>Cek Palindrom</h2>
+
+    <input type="text" id="kata" placeholder="Masukkan Kata/Angka"> <!-- input -->
+    <button onclick="cekPalindrom()">Cek</button>
+
+    <p id="hasilPalindrom"></p>
+
+    <button onclick="back()">Kembali</button>
+</div>
+
+<!-- ===== FAKTORIAL ===== -->
+<div id="faktorial" class="box hidden"> <!-- halaman faktorial -->
+    <h2>Hitung Faktorial</h2>
+
+    <input type="number" id="faktorialInput" placeholder="Masukkan Angka">
+    <button onclick="hitungFaktorial()">Hitung</button>
+
+    <p id="hasilFaktorial"></p>
+
+    <button onclick="back()">Kembali</button>
+</div>
+
+<script src="script.js"></script> <!-- hubungkan js -->
+</body>
+</html>
